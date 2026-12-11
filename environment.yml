@@ -1,0 +1,10 @@
+name: hypho-review
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - minimap2>=2.26
+  - numpy
+  - pandas
+  - matplotlib
