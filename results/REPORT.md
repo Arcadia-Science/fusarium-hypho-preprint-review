@@ -1,7 +1,7 @@
 # Reanalysis of the deposited amplicon reads for Abeysinghe et al. 2026
 
 Preprint: bioRxiv [10.64898/2026.11.22.768452](https://doi.org/10.64898/2026.11.22.768452) (CC BY-NC-ND; cited only, no content reproduced).
-Data: De la Vega & Abeysinghe 2026, figshare [10.6084/m9.figshare.32896301](https://doi.org/10.6084/m9.figshare.32896301) (CC BY 4.0).
+Data: De la Vega & Abeysinghe 2026, figshare [10.6084/m9.figshare.32896301](https://doi.org/10.6084/m9.figshare.32896301), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made: subsampled, classified and summarized per sample; not reviewed or endorsed by the original authors.
 
 ## What was analysed
 The figshare deposit holds three Nanopore runs (7RHHSH, BJ3GCK, XL27JL): 19 samples, each with one 16S and one 18S file of about 4,900 reads. Every read already has mean quality of at least Q10 and is 400 to 3,000 bp, so the files appear to be filtered before upload. From each file, 1,000 reads were drawn at random. Each read was aligned with minimap2 (map-ont, base-level) to PR2 v5.1 plus NCBI RefSeq 16S, and its best hit was kept when identity was at least 85% over at least 70% of the read. Changing the cutoff to 80% or 90% moved no key share by more than 0.6 percentage points.

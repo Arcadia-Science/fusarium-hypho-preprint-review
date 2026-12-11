@@ -78,4 +78,6 @@ Each mapping script takes about 25–30 minutes on 2 CPUs. Subsampling uses seed
 | PR2 v5.1 (Guillou et al. 2013, *Nucleic Acids Res* 41:D597) | MIT | Not redistributed; downloaded by the user |
 | NCBI RefSeq Targeted Loci 16S | NCBI public data | Not redistributed; downloaded by the user |
 
+**Attribution for the derived results.** The tables and figure in `results/` are adapted from "A New Dimension of Cross-Kingdom Interaction in the Hyphosphere" by Esau De la Vega and Gayan Abeysinghe, figshare, [doi:10.6084/m9.figshare.32896301](https://doi.org/10.6084/m9.figshare.32896301), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made: reads were subsampled, classified against PR2 and NCBI 16S, and summarized per sample. The original authors have not reviewed or endorsed this reanalysis.
+
 Not included on purpose: the preprint PDF, supplement, figures and text (CC BY-NC-ND does not allow adapted versions), and the raw reads and reference databases (size; downloaded by the scripts' user).
