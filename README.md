@@ -11,7 +11,7 @@ The analysis uses only the amplicon reads the authors shared openly on figshare
 The full write-up, including questions for the authors, is in [`results/REPORT.md`](results/REPORT.md). These are observations from one classification method applied to the deposited files. The authors may have context we don't, especially on how the files map to the samples in the preprint.
 
 **Strengths**
-- **A simple, testable question** about whether fungal hyphae shape where a protist predator meets its bacterial prey.
+- **A clear, testable hypothesis** about whether fungal hyphae shape where a protist predator meets its bacterial prey.
 - **Open data.** Per-sample 16S and 18S reads are shared under CC BY 4.0, which made this check possible.
 - **The colpodid ciliate result reproduces.** A colpodid close to *Paracolpoda steinii* is 71–91% of every G file in both runs, and the result holds at identity cutoffs from 80% to 90%.
 - **Consistent replicates** and **full-length Nanopore amplicons** for both markers, all reads at least Q10.
