@@ -6,6 +6,8 @@ Code and results from our reading of the bioRxiv preprint
 The analysis uses only the amplicon reads the authors shared openly on figshare
 ([doi:10.6084/m9.figshare.32896301](https://doi.org/10.6084/m9.figshare.32896301), CC BY 4.0). We thank them for sharing the data.
 
+We share this in the spirit of open science. When authors share their data, others can look at it closely, comment publicly and build on it. That kind of open exchange helps the whole community strengthen the science, and we hope this reanalysis is useful to the authors and to other readers.
+
 ## Summary of observations
 
 The full write-up, including questions for the authors, is in [`results/REPORT.md`](results/REPORT.md). These are observations from one classification method applied to the deposited files. The authors may have context we don't, especially on how the files map to the samples in the preprint.
