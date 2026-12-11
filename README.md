@@ -64,6 +64,9 @@ Each mapping script takes about 25–30 minutes on 2 CPUs. `fungal_check_fulldep
 
 ## Method in brief
 
+The analysis code was written and run with Claude Opus 5.5 (Anthropic).
+
+
 - **Filtering:** mean Q ≥ 10 and 400–3,000 bp. Every deposited read already passes, so the uploaded files appear to be filtered.
 - **Subsampling:** 1,000 random reads per file.
 - **Mapping:** `minimap2 -x map-ont -c --secondary=no` against PR2 v5.1 plus NCBI RefSeq 16S, keeping each read's best hit.
