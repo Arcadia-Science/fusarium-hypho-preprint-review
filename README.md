@@ -24,8 +24,6 @@ The full write-up, including questions for the authors, is in [`results/REPORT.m
   - The other is mostly an unmatched ~500 bp product.
 - **Few *Fusarium* reads in G-file 18S.** Of 57,898 reads, 24 have a fungal best hit and 12 are *Fusarium*. Primer bias against ascomycetes is a likely explanation: rhizosphere fungal reads are 258 of 276 Basidiomycota and 1 Ascomycota.
 
-`statistics_checks.py` is separate from the reads. It holds general, illustrative simulations of how some motility statistics behave (Mann-Whitney p-value floors at small n, MSD exponents, alignment under confinement), using generic parameters only.
-
 ## Layout
 
 ```
@@ -34,7 +32,6 @@ analysis/
   reclassify_reads.py         1,000 reads per file -> sample_composition.csv, composition_by_sample.png,
                               robustness_identity_cutoffs.csv
   fungal_check_fulldepth.py   all G-file 18S reads -> g18_fulldepth_fungal_counts.csv, primer-bias checks
-  statistics_checks.py        general motility-statistics simulations (numpy only, seconds)
 results/
   REPORT.md                   observations, questions for the authors, limits
   sample_composition.csv      one row per file: QC and genus-group shares (16S and 18S)
@@ -55,7 +52,6 @@ LICENSE                       MIT (code)
 4. Run:
 
 ```bash
-python analysis/statistics_checks.py
 cd analysis
 REFS="--pr2 ../refs/pr2_version_5.1.0_SSU_taxo_long.fasta.gz --bac16s ../refs/bacteria.16SrRNA.fna.gz --arc16s ../refs/archaea.16SrRNA.fna.gz"
 python reclassify_reads.py       --data ../data $REFS --out ../results --work ../work
