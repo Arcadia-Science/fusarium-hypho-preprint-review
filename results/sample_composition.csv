@@ -1,4 +1,4 @@
-run,label,gene,sample,reads_raw,median_read_len,pct_reads_under_1000bp,reads_classified,pct_Enterobacter,pct_Pantoea,pct_Other bacteria,pct_Below 85% identity,pct_No match (one ~500 bp artifact),pct_Colpodida_X,pct_Colpoda steinii,pct_Paracercomonas,pct_Acanthamoeba,pct_Other eukaryotes,pct_Fungi,pct_Plant (Gossypium),pct_Unassigned
+run,label,gene,sample,reads_raw,median_read_len,pct_reads_under_1000bp,reads_classified,pct_Enterobacter,pct_Pantoea,pct_Other bacteria,pct_Below 85% identity,pct_Unmatched ~500 bp product,pct_Colpodida_X,pct_Colpoda steinii,pct_Paracercomonas,pct_Acanthamoeba,pct_Other eukaryotes,pct_Fungi,pct_Plant (Gossypium),pct_Unassigned
 XL27JL,R1,16S,XL27JL_R1_16S,4921,1441,39.3,1000,0.0,0.0,68.5,23.3,8.2,,,,,,,,
 XL27JL,R2,16S,XL27JL_R2_16S,4838,1439,39.4,1000,0.0,0.0,73.6,17.9,8.5,,,,,,,,
 XL27JL,R3,16S,XL27JL_R3_16S,4871,1215,32.9,1000,0.0,0.0,75.4,17.3,7.3,,,,,,,,

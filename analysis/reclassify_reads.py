@@ -44,7 +44,7 @@ R.drop(columns="hdr").to_csv(WORK / "read_assignments.csv", index=False)
 
 
 def group16(r):
-    if r.cat_t == "no hit": return "No match (one ~500 bp artifact)"
+    if r.cat_t == "no hit": return "Unmatched ~500 bp product"
     if r.cat_t == "below threshold": return "Below 85% identity"
     if r.genus_t in ("Enterobacter", "Pantoea"): return r.genus_t
     return "Other bacteria"
@@ -66,11 +66,11 @@ R["label"] = R["sample"].str.split("_").str[1]
 
 order = [("XL27JL", l) for l in ["R1", "R2", "R3", "G1", "G2", "G3", "G4", "G5", "G6"]] + \
         [("7RHHSH", f"G{i}") for i in range(1, 7)] + [("BJ3GCK", l) for l in ["SP11", "SP12", "SP21", "SP22"]]
-cats16 = ["Enterobacter", "Pantoea", "Other bacteria", "Below 85% identity", "No match (one ~500 bp artifact)"]
+cats16 = ["Enterobacter", "Pantoea", "Other bacteria", "Below 85% identity", "Unmatched ~500 bp product"]
 cats18 = ["Colpodida_X", "Colpoda steinii", "Paracercomonas", "Acanthamoeba", "Other eukaryotes", "Fungi",
           "Plant (Gossypium)", "Unassigned"]
 col16 = {"Enterobacter": "#2F6DB5", "Pantoea": "#E08A1E", "Other bacteria": "#9DB4CF",
-         "Below 85% identity": "#D9D9D9", "No match (one ~500 bp artifact)": "#555555"}
+         "Below 85% identity": "#D9D9D9", "Unmatched ~500 bp product": "#555555"}
 col18 = {"Colpodida_X": "#1B7F79", "Colpoda steinii": "#6CC2BB", "Paracercomonas": "#7B4FA0",
          "Acanthamoeba": "#D4A017", "Other eukaryotes": "#C9C3DD", "Fungi": "#8C5A3C",
          "Plant (Gossypium)": "#9AAE6A", "Unassigned": "#D9D9D9"}
@@ -108,7 +108,7 @@ plt.rcParams.update({"font.size": 9, "axes.titlesize": 9, "axes.labelsize": 9, "
                      "savefig.bbox": "tight"})
 fig, axes = plt.subplots(2, 1, figsize=(5.45, 5.4), sharex=True, gridspec_kw={"hspace": 0.38})
 x = np.arange(len(order))
-titles = (r"16S: $\it{Enterobacter}$ dominates only the SP files", "18S: G files hold almost no fungal reads")
+titles = ("16S read composition per deposited file", "18S read composition per deposited file")
 for ax, s, cats, cols_, title in ((axes[0], s16, cats16, col16, titles[0]), (axes[1], s18, cats18, col18, titles[1])):
     bottom = np.zeros(len(x))
     for c in cats:
@@ -123,8 +123,8 @@ for ax, s, cats, cols_, title in ((axes[0], s16, cats16, col16, titles[0]), (axe
     for t_ in leg.get_texts():
         if t_.get_text() in ("Enterobacter", "Pantoea", "Paracercomonas", "Acanthamoeba", "Colpoda steinii"):
             t_.set_fontstyle("italic")
-        if t_.get_text().startswith("No match"):
-            t_.set_text("No match (~500 bp\nPCR artifact)")
+        if t_.get_text().startswith("Unmatched"):
+            t_.set_text("Unmatched ~500 bp\nproduct")
 axes[1].set_xticks(x); axes[1].set_xticklabels([l for _, l in order], rotation=90)
 for xpos, name in ((4, "XL27JL"), (11.5, "7RHHSH"), (16.5, "BJ3GCK")):
     axes[1].annotate(name, xy=(xpos, 0), xycoords=("data", "axes fraction"), xytext=(0, -28),
