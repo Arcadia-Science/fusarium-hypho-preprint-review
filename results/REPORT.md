@@ -5,6 +5,14 @@ Data: De la Vega & Abeysinghe 2026, figshare [10.6084/m9.figshare.32896301](http
 
 We thank the authors for making their reads openly available, which made this reanalysis possible. What follows is our reading of the deposited files with one classification method. It may differ from the authors' results for reasons we can't see from the deposit alone, and we've listed the questions we would most like to ask them.
 
+## Strengths
+- **A simple, testable question.** The preprint asks whether fungal hyphae shape where a protist predator meets its bacterial prey. That is a clear idea that others can test with their own soils and fungi.
+- **Open data under a permissive license.** The reads are on figshare under CC BY 4.0, per sample and per marker, so anyone can check the results. Many amplicon studies share only summary tables or nothing.
+- **The central protist result holds up.** A colpodid ciliate is 71 to 91% of the 18S reads in every one of the twelve G files, across two sequencing runs. Moving the identity cutoff from 85% to 80% or 90% changed no key share by more than 0.6 percentage points.
+- **Consistent replicates.** Files that look like replicates agree closely: *Paracercomonas* is 94 to 95% of SP 18S reads, and *Pantoea* is 52 to 57% of 7RHHSH G 16S reads.
+- **Full-length markers for both kingdoms.** Both 16S and 18S were sequenced as long Nanopore amplicons, and every deposited read is at least Q10. Long reads can resolve taxa more finely than the short single-region amplicons common in soil surveys.
+- **The 18S assay picks up soil eukaryotes broadly.** The rhizosphere 18S files contain protists and fungi (*Psathyrella* and other Agaricomycetes), so the assay is not limited to one group.
+
 ## What was analysed
 The figshare deposit holds three Nanopore runs (7RHHSH, BJ3GCK, XL27JL): 19 samples, each with one 16S and one 18S file of about 4,900 reads (one file has 3,484). Every read already has mean quality of at least Q10 and is 400 to 3,000 bp, so the files appear to be filtered before upload. From each file, 1,000 reads were drawn at random. Each read was aligned with minimap2 (map-ont, base-level) to PR2 v5.1 plus NCBI RefSeq 16S, and its best hit was kept when identity was at least 85% over at least 70% of the read. Changing the cutoff to 80% or 90% moved no key share by more than 0.6 percentage points.
 
