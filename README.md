@@ -22,10 +22,6 @@ The full write-up, including questions for the authors, is in [`results/REPORT.m
 
 **Open points**
 - **Sample labels.** The deposit holds 19 samples labelled R1–R3, G1–G6 (in two runs) and SP11–SP22. We couldn't tell which files correspond to which baiting generation.
-- **Bacterial composition differs from what we expected.** In our classification:
-  - *Enterobacter* is most abundant in the SP files.
-  - One set of G-file 16S libraries is mostly *Pantoea*.
-  - The other is mostly an unmatched ~500 bp product.
 - **Few *Fusarium* reads in G-file 18S.** Of 57,898 reads, 24 have a fungal best hit and 12 are *Fusarium*. Primer bias against ascomycetes is a likely explanation: rhizosphere fungal reads are 258 of 276 Basidiomycota and 1 Ascomycota.
 
 ## Layout
@@ -79,8 +75,6 @@ The analysis code was written and run with Claude Opus 5.5 (Anthropic).
 
 - Best-hit assignment differs from the authors' classifier (Emu), so genus calls are best read at family level.
 - We couldn't map deposited labels to the preprint's groups, so group statistics (diversity, β-NTI) were not redone.
-- Primer match to *Fusarium* couldn't be tested: PR2 sequences are trimmed short of the primer sites, and we don't have the primer sequences.
-- Only three unmatched 16S reads were checked by BLAST.
 
 ## Data sources and licensing
 
